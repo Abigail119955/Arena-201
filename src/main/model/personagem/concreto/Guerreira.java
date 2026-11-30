@@ -1,4 +1,8 @@
-public class Guerreira extends Personagem{
+package main.model.personagem.concreto;
+
+import main.model.personagem.Personagem;
+
+public class Guerreira extends Personagem {
 
     public int escudo = 3;
 
